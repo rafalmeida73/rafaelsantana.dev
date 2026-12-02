@@ -25,7 +25,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-import": "^2.32.0",
     "typescript": "^5",
     "prettier-plugin-tailwindcss": "^0.8.1",
