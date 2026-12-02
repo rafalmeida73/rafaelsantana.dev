@@ -30,5 +30,8 @@
     "typescript": "^5",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "prettier": "^3.10.1"
+  },
+  "resolutions": {
+    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.1"
   }
 }
