@@ -104,7 +104,7 @@ export const InitialContent = () => {
       <section className="h-screen w-screen overflow-hidden">
         <div
           ref={imageRef}
-          className="from-primary to-primary/20 relative top-2/4 left-4/5 z-0 h-125 w-87.5 -translate-x-1/2 -translate-y-1/2 rotate-[5deg] bg-linear-to-t"
+          className="from-primary to-primary/20 relative top-2/4 left-4/5 z-0 h-125 w-87.5 -translate-x-1/2 -translate-y-1/2 rotate-[5deg] bg-linear-to-t lg:left-[calc(50%_+_290px)]"
           style={{ willChange: "transform" }}
         >
           <Image
@@ -118,7 +118,7 @@ export const InitialContent = () => {
 
         <noscript>
           <div
-            className="from-primary to-primary/20 relative top-2/4 left-4/5 z-0 h-125 w-87.5 -translate-x-1/2 -translate-y-1/2 rotate-[5deg] bg-linear-to-t"
+            className="from-primary to-primary/20 relative top-2/4 left-4/5 z-0 h-125 w-87.5 -translate-x-1/2 -translate-y-1/2 rotate-[5deg] bg-linear-to-t lg:left-[calc(50%_+_290px)]"
             style={{ willChange: "transform" }}
           >
             <Image
