@@ -11,15 +11,13 @@ gsap.registerPlugin(SplitText);
 export const InitialContent = () => {
   const titleRef = useRef(null);
   const subTitleRef = useRef(null);
-  const imageRef = useRef(null);
-  const linksRef = useRef(null);
+  const proofRef = useRef(null);
+  const imageRef = useRef<HTMLDivElement>(null);
+  const linksRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    gsap.set([titleRef.current, imageRef.current, subTitleRef.current], {
+    gsap.set([titleRef.current, subTitleRef.current, proofRef.current], {
       display: "block",
-    });
-    gsap.set(linksRef.current, {
-      display: "flex",
     });
 
     const split = SplitText.create(titleRef.current, { type: "words,chars" });
@@ -55,31 +53,48 @@ export const InitialContent = () => {
         },
         "-=0.6",
       )
-
-      .from(
-        imageRef.current,
+      .to(
+        proofRef.current,
         {
-          opacity: 0,
-          y: 1000,
-          rotate: -10,
-          duration: 1,
+          opacity: 1,
+          top: "0",
+          duration: 0.8,
           ease: "power3.out",
         },
-        "-=0.8",
+        "-=0.6",
       )
 
-      .from(
-        linksRef.current,
-        {
-          opacity: 0,
-          bottom: "-5%",
-          duration: 1,
-          ease: "power3.out",
-        },
-        "-=0.8",
-      );
+    const imageEntrance = gsap.fromTo(
+      imageRef.current,
+      {
+        opacity: 0,
+        y: 1000,
+        rotate: -10,
+      },
+      {
+        opacity: 1,
+        y: 0,
+        rotate: 5,
+        duration: 1,
+        delay: 0.95,
+        ease: "power3.out",
+      },
+    );
+    const linksEntrance = gsap.fromTo(
+      linksRef.current,
+      { opacity: 0, bottom: "-5%" },
+      {
+        opacity: 1,
+        bottom: "10%",
+        duration: 1,
+        delay: 1.15,
+        ease: "power3.out",
+      },
+    );
 
     return () => {
+      imageEntrance.kill();
+      linksEntrance.kill();
       split.revert();
     };
   }, []);
@@ -89,7 +104,7 @@ export const InitialContent = () => {
       <section className="h-screen w-screen overflow-hidden">
         <div
           ref={imageRef}
-          className="from-primary to-primary/20 relative top-2/4 left-4/5 z-0 hidden h-125 w-87.5 -translate-x-1/2 -translate-y-1/2 rotate-[5deg] bg-linear-to-t"
+          className="from-primary to-primary/20 relative top-2/4 left-4/5 z-0 h-125 w-87.5 -translate-x-1/2 -translate-y-1/2 rotate-[5deg] bg-linear-to-t"
           style={{ willChange: "transform" }}
         >
           <Image
@@ -103,7 +118,6 @@ export const InitialContent = () => {
 
         <noscript>
           <div
-            ref={imageRef}
             className="from-primary to-primary/20 relative top-2/4 left-4/5 z-0 h-125 w-87.5 -translate-x-1/2 -translate-y-1/2 rotate-[5deg] bg-linear-to-t"
             style={{ willChange: "transform" }}
           >
@@ -118,7 +132,7 @@ export const InitialContent = () => {
           </div>
         </noscript>
 
-        <div className="absolute top-[70%] left-2/4 z-0 -translate-x-1/2 -translate-y-1/2 text-center md:top-2/4">
+        <div className="absolute top-[70%] left-2/4 z-0 w-[90vw] max-w-5xl -translate-x-1/2 -translate-y-1/2 text-center md:top-2/4 md:left-[calc(50%_-_160px)]">
           <div className="clip-path mx-0 my-[0.5em]">
             <h1
               ref={titleRef}
@@ -129,34 +143,43 @@ export const InitialContent = () => {
             </h1>
             <h2
               ref={subTitleRef}
-              className="relative top-75 hidden text-[1.3rem] md:text-[2rem] lg:text-[2rem]"
+              className="relative top-75 hidden whitespace-normal text-[1rem] md:text-[1.4rem] lg:text-[1.75rem]"
               style={{ willChange: "opacity, top" }}
             >
-              Full-Stack Developer
+              Senior Full-Stack Developer — React Native &amp; Node.js
             </h2>
+            <p
+              ref={proofRef}
+              className="relative top-75 hidden px-6 pt-3 text-xs md:text-sm"
+              style={{ willChange: "opacity, top" }}
+            >
+              5+ years building production mobile &amp; web products ·
+              ERP-integrated apps · AI-assisted development
+            </p>
 
             <noscript>
               <h1
-                ref={titleRef}
                 className="top-75 text-[5rem] md:text-[7rem] lg:text-[12rem]"
                 style={{ willChange: "opacity, top" }}
               >
                 Rafael
               </h1>
-              <h2
-                ref={subTitleRef}
-                className="relative top-75 hidden text-[1.3rem] md:text-[2rem] lg:text-[2rem]"
-                style={{ willChange: "opacity, top" }}
-              >
-                Full-Stack Developer
-              </h2>
+              <div className="text-center">
+                <h2 className="text-base md:text-xl">
+                  Senior Full-Stack Developer — React Native &amp; Node.js
+                </h2>
+                <p className="px-6 pt-3 text-xs md:text-sm">
+                  5+ years building production mobile &amp; web products ·
+                  ERP-integrated apps · AI-assisted development
+                </p>
+              </div>
             </noscript>
           </div>
         </div>
 
         <div
           ref={linksRef}
-          className="absolute bottom-[10%] left-2/4 hidden w-full -translate-x-1/2 translate-y-[0%] items-center justify-center gap-8 text-center"
+          className="absolute bottom-[10%] left-2/4 flex w-full -translate-x-1/2 translate-y-[0%] items-center justify-center gap-8 text-center"
         >
           <ProfileIcons type="email" />
           <ProfileIcons type="github" />
@@ -166,7 +189,6 @@ export const InitialContent = () => {
 
         <noscript>
           <div
-            ref={linksRef}
             className="absolute bottom-[10%] left-2/4 flex w-full -translate-x-1/2 translate-y-[0%] items-center justify-center gap-8 text-center"
           >
             <ProfileIcons type="email" />

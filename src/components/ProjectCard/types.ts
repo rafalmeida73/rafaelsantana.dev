@@ -10,6 +10,6 @@ export interface ProjectCardProps {
   link?: string;
   android?: string;
   ios?: string;
-  year: number;
+  year?: number;
   techs: Array<string>;
 }

@@ -25,17 +25,33 @@ const montserrat = Montserrat({
   display: "swap",
 });
 
+const title =
+  "Rafael Santana — Senior Full-Stack Developer (React Native & Node.js)";
 const description =
-  "Mobile Developer, passionate about technology, always looking for challenges and projects to have constant learning.";
+  "Senior full-stack developer with 5+ years building production mobile and web products. React Native, TypeScript, Node.js, NestJS, GraphQL, Expo, Jest, DDD, CI/CD, RAG, LangChain, and ERP integration.";
 export const metadata: Metadata = {
-  title: "Rafael Santana",
+  title,
   description,
-  keywords:
-    "Mobile, React Js, React Native, Rafael Santana, developer, Full-Stack Developer, web developer, front-end developer, back-end developer, full-stack developer",
+  keywords: [
+    "Rafael Santana",
+    "Senior Full-Stack Developer",
+    "React Native",
+    "TypeScript",
+    "Node.js",
+    "NestJS",
+    "GraphQL",
+    "Expo",
+    "Jest",
+    "DDD",
+    "CI/CD",
+    "RAG",
+    "LangChain",
+    "ERP integration",
+  ],
   openGraph: {
     type: "website",
     url: "https://rafaelsantana.dev/",
-    title: "Rafael Santana",
+    title,
     description,
     images: [
       {
@@ -48,7 +64,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rafael Santana",
+    title,
     description,
     images: [
       {

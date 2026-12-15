@@ -54,9 +54,11 @@ export const ProjectCard = ({
       <div className="grid grid-rows-1 gap-12 p-2 md:grid-cols-3">
         <div>
           <p className="mt-5 mb-4 text-2xl font-bold">{title}</p>
-          <p className="w-fit rounded-2xl border p-1 px-3 text-sm text-white">
-            {year}
-          </p>
+          {year && (
+            <p className="w-fit rounded-2xl border p-1 px-3 text-sm text-white">
+              {year}
+            </p>
+          )}
 
           <div className="mt-5 flex flex-wrap gap-4">
             {android && (

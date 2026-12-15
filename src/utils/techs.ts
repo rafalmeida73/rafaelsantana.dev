@@ -1,39 +1,31 @@
 export const techs = [
   {
-    title: "PostgreSQL",
-    img: "/img/icons/postgresql.webp",
+    title: "React Native",
+    img: "/img/icons/reactNative.webp",
   },
   {
-    title: "Html",
-    img: "/img/icons/html.webp",
-  },
-  {
-    title: "Css",
-    img: "/img/icons/css.webp",
-  },
-  {
-    title: "Tailwind",
-    img: "/img/icons/tailwindcss.webp",
-  },
-  {
-    title: "MySql",
-    img: "/img/icons/mysql.webp",
-  },
-  {
-    title: "Javascript",
-    img: "/img/icons/js.webp",
+    title: "TypeScript",
+    img: "/img/icons/ts.webp",
   },
   {
     title: "React",
     img: "/img/icons/react.webp",
   },
   {
-    title: "React Native",
-    img: "/img/icons/reactNative.webp",
+    title: "Tailwind CSS",
+    img: "/img/icons/tailwindcss.webp",
   },
   {
-    title: "Typescript",
-    img: "/img/icons/ts.webp",
+    title: "JavaScript",
+    img: "/img/icons/js.webp",
+  },
+  {
+    title: "PostgreSQL",
+    img: "/img/icons/postgresql.webp",
+  },
+  {
+    title: "MySql",
+    img: "/img/icons/mysql.webp",
   },
   {
     title: "Firebase",
@@ -58,5 +50,13 @@ export const techs = [
   {
     title: "Bitrix24",
     img: "/img/icons/bitrix24.png",
+  },
+  {
+    title: "HTML",
+    img: "/img/icons/html.webp",
+  },
+  {
+    title: "CSS",
+    img: "/img/icons/css.webp",
   },
 ];

@@ -1,4 +1,4 @@
-export const projects = [
+const allProjects = [
   {
     title: "Photo generator",
     description:
@@ -69,9 +69,9 @@ export const projects = [
     techs: ["React Native", "Reanimated", "TypeScript"],
   },
   {
-    title: "Portal do cliente - MedSystems",
+    title: "Portal do Cliente — Medsystems",
     description:
-      "MedSystems Customer Portal is a platform exclusively for customers who have acquired aesthetic and dermatological technologies from the company. Its objective is to centralize in a single environment several services to ensure more efficient management and complete support.",
+      "Built the Medsystems customer portal website, centralizing customer services in one place. The website receives 1,000+ visits per day; the companion app is available on Android and iOS.",
     link: "",
     android:
       "https://play.google.com/store/apps/details?id=com.medsystems.portalcliente",
@@ -93,12 +93,12 @@ export const projects = [
       },
     ],
     year: 2025,
-    techs: ["React Native", "Styled Components", "Firebase", "TypeScript"],
+    techs: ["React Native", "TypeScript"],
   },
   {
-    title: "Portal Vendedor - MedSystems",
+    title: "Portal Vendedor — Medsystems",
     description:
-      "The application is a complete platform of commercial and strategic management, developed to provide a unified view in real time of the main activities of the sales area and customer relationship.",
+      "Built a sales management app that gives the commercial team a unified, real-time view of sales activities and customer relationships.",
     link: "",
     android:
       "https://play.google.com/store/apps/details?id=com.medsystems.portalvendedor",
@@ -120,11 +120,12 @@ export const projects = [
       },
     ],
     year: 2025,
-    techs: ["React Native", "Styled Components", "TypeScript"],
+    techs: ["React Native", "TypeScript"],
   },
   {
-    title: "SkinSales",
-    description: "Sales proposal generator for Medsystems employees",
+    title: "SkinSales — Medsystems",
+    description:
+      "Built a proposal-generation app for Medsystems employees, helping the team prepare sales proposals from mobile.",
     link: "",
     android:
       "https://play.google.com/store/apps/details?id=com.aeskins.propostasvendas",
@@ -145,11 +146,11 @@ export const projects = [
       },
     ],
     year: 2025,
-    techs: ["React Native", "Styled Components", "Firebase", "TypeScript"],
+    techs: ["React Native", "TypeScript"],
   },
   {
     title: "MedCalendar",
-    description: "Scheduling of equipment demonstrations.",
+    description: "Built a web app for scheduling equipment demonstrations.",
     link: "https://med-calendar.vercel.app/",
     android: "",
     ios: "",
@@ -167,7 +168,7 @@ export const projects = [
   {
     title: "MedStock",
     description:
-      "Website developed for Medsystems, where it is possible to control the customer’s stock that the product arrive in a minimum stock, the system already generates a purchase order for the company’s erp.",
+      "Built a customer stock-management web app that generates a purchase order in the company ERP when a product reaches its minimum stock level.",
     link: "https://comunidade.medsystems.com.br/",
     android: "",
     ios: "",
@@ -188,18 +189,12 @@ export const projects = [
       },
     ],
     year: 2025,
-    techs: [
-      "Next.js",
-      "MUI",
-      "Firebase",
-      "React Query",
-      "TypeScript",
-      "React Hook Form",
-    ],
+    techs: ["Next.js", "TypeScript", "React Query"],
   },
   {
-    title: "MedSales",
-    description: "Sales proposal generator for Medsystems employees",
+    title: "MedSales — Medsystems",
+    description:
+      "Built a proposal-generation app for Medsystems employees, helping the team prepare sales proposals from mobile.",
     link: "",
     android:
       "https://play.google.com/store/apps/details?id=com.medsystems.propostasvendas",
@@ -221,12 +216,12 @@ export const projects = [
       },
     ],
     year: 2024,
-    techs: ["React Native", "Styled Components", "Firebase", "TypeScript"],
+    techs: ["React Native", "TypeScript"],
   },
   {
     title: "MedInventory",
     description:
-      "MedInventory is a solution that simplifies and improves the way our employees manage inventory.",
+      "Built a logistics inventory app with barcode and data-matrix scanning integrated with the company ERP, eliminating manual code typing in stock checks and updating inventory data automatically.",
     link: "",
     android:
       "https://play.google.com/store/apps/details?id=br.com.helpdesk.medsystems.medinventory",
@@ -248,12 +243,12 @@ export const projects = [
       },
     ],
     year: 2024,
-    techs: ["React Native", "Styled Components"],
+    techs: ["React Native", "TypeScript", "ERP integration"],
   },
   {
     title: "MedEntregas",
     description:
-      "MedEntregas is a solution that simplifies and improves the way employees manage their deliveries. With an intuitive interface and powerful features, we offer users the ability to track, record, and monitor their deliveries efficiently.",
+      "Built a delivery app for employees to record, track, and monitor deliveries.",
     link: "",
     android:
       "https://play.google.com/store/apps/details?id=br.com.helpdesk.medsystems.app",
@@ -275,12 +270,12 @@ export const projects = [
       },
     ],
     year: 2024,
-    techs: ["React Native", "Styled Components"],
+    techs: ["React Native", "TypeScript"],
   },
   {
     title: "Hortifruti Natural da Terra",
     description:
-      "Hortifruti Natural da Terra is an ecommerce application in the hortifruit sector, developed with React Native.",
+      "Contributed to the React Native e-commerce app for Hortifruti Natural da Terra during a fully remote engagement at WebJump. Across the WebJump e-commerce work, applied DDD with GraphQL, Adobe Commerce, and Adyen; reached 96% Jest coverage in two months, reduced GraphQL request time by 70%+, and used Branch.io deep links converting 5,000+ users per day. The app rating improved from 2 to 4 stars.",
     link: "",
     android:
       "https://play.google.com/store/apps/details?id=br.com.hortifruti.app",
@@ -296,16 +291,19 @@ export const projects = [
     year: 2024,
     techs: [
       "React Native",
-      "Styled Components",
-      "Firebase",
-      "Magento",
-      "Graphql",
+      "TypeScript",
+      "DDD",
+      "GraphQL",
+      "Adobe Commerce",
+      "Adyen",
+      "Jest",
+      "Bitrise CI/CD",
     ],
   },
   {
     title: "Broto",
     description:
-      "Broto is an application where you can find machines, implements, energy equipment, irrigation and storage, services, inputs and technologies aimed at precision agriculture.",
+      "Built a React Native e-commerce app for Broto, an agricultural marketplace from one of Brazil's largest banks. The WebJump implementation used DDD, GraphQL, Adobe Commerce, Adyen, Jest, and Bitrise CI/CD.",
     link: "",
     android: "https://play.google.com/store/apps/details?id=broto.mobile.app",
     ios: "https://apps.apple.com/br/app/broto/id1619769755",
@@ -328,10 +326,44 @@ export const projects = [
     year: 2023,
     techs: [
       "React Native",
-      "Styled Components",
-      "Firebase",
-      "Magento",
-      "Graphql",
+      "TypeScript",
+      "DDD",
+      "GraphQL",
+      "Adobe Commerce",
+      "Adyen",
+      "Jest",
+      "Bitrise CI/CD",
     ],
   },
 ];
+
+const featuredProjectTitles = [
+  "MedSales — Medsystems",
+  "Portal do Cliente — Medsystems",
+  "Portal Vendedor — Medsystems",
+  "MedInventory",
+  "SkinSales — Medsystems",
+  "Broto",
+  "Hortifruti Natural da Terra",
+];
+
+const experimentTitles = [
+  "Assinatura de E-mail - Grupo Medsystems",
+  "heart-switch-react-native",
+  "Photo generator",
+];
+
+export const projects = [
+  ...featuredProjectTitles.flatMap((title) =>
+    allProjects.filter((project) => project.title === title),
+  ),
+  ...allProjects.filter(
+    (project) =>
+      !featuredProjectTitles.includes(project.title) &&
+      !experimentTitles.includes(project.title),
+  ),
+];
+
+export const experiments = allProjects.filter((project) =>
+  experimentTitles.includes(project.title),
+);
