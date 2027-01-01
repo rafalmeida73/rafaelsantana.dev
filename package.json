@@ -29,7 +29,7 @@
     "eslint-plugin-import": "^2.32.0",
     "typescript": "^6",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.3"
   },
   "resolutions": {
     "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.1",
